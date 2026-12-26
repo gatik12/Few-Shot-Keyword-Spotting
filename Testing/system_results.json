@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "genuine": {
+      "correct": 20,
+      "total": 20
+    },
+    "near-miss": {
+      "correct": 40,
+      "total": 40
+    },
+    "other voice": {
+      "correct": 5,
+      "total": 5
+    },
+    "unrelated": {
+      "correct": 15,
+      "total": 15
+    }
+  },
+  "latency_ms_mean": 339.1,
+  "latency_ms_p95": 453.8,
+  "failures": []
+}

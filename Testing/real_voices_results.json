@@ -1,0 +1,24 @@
+{
+  "enrollment": {
+    "ok": 10,
+    "refused": 2
+  },
+  "genuine": {
+    "ok": 14,
+    "wrong": 2
+  },
+  "near-miss": {
+    "ok": 10
+  },
+  "other voice": {
+    "ok": 29,
+    "wrong": 1
+  },
+  "notes": [
+    "backward forward   2aca1e72: genuine missed -> rejected_unknown heard 'THANK YOU' voice None",
+    "backward forward   2aca1e72: genuine missed -> rejected_unknown heard 'THANK YOU' voice None",
+    "backward forward   2aca1e72: WRONG VOICE ACCEPTED (03401e93) score 0.427",
+    "learn visual       2aca1e72: enrollment refused -- Your takes were heard as different words each time (take 1: \"right be sure\"; take 2: \"thank you\"; take 3: \"lan",
+    "follow forward     2aca1e72: enrollment refused -- Your takes were heard as different words each time (take 1: \"forward\"; take 2: \"oro fuego\"; take 3: \"follow fo"
+  ]
+}
